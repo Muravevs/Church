@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: ChurchDll
+  m_EditorClassIdentifier: 
+  m_GroupName: ChurchDll
+  m_GUID: 49bf0d3b045a96f4fbc8349c9ea428a3
+  m_SerializeEntries:
+  - m_GUID: 97230dbe8dbf8264e945227b8089774e
+    m_Address: Tour_Surgut_Church.dll
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: a5bf107473575c240a1b683c2c6092c4, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 5efaed14699bffb4282bd760906508d9, type: 2}
+    - {fileID: 11400000, guid: 98752923450ddd1439a80b0cb2ba6dc5, type: 2}

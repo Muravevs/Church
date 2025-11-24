@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 468a46d0ae32c3544b7d98094e6448a9, type: 3}
+  m_Name: AddressableAssetSettings
+  m_EditorClassIdentifier: 
+  m_DefaultGroup: a55037b8d9a7d2344a9a8f38b5905a82
+  m_currentHash:
+    serializedVersion: 2
+    Hash: 5b11d7baf8ccd4fff0d1bf1c5def37a7
+  m_OptimizeCatalogSize: 0
+  m_BuildRemoteCatalog: 1
+  m_BundleLocalCatalog: 0
+  m_CatalogRequestsTimeout: 0
+  m_DisableCatalogUpdateOnStart: 0
+  m_InternalIdNamingMode: 0
+  m_InternalBundleIdMode: 1
+  m_AssetLoadMode: 0
+  m_BundledAssetProviderType:
+    m_AssemblyName: Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_ClassName: UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider
+  m_AssetBundleProviderType:
+    m_AssemblyName: Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_ClassName: UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider
+  m_IgnoreUnsupportedFilesInBuild: 0
+  m_UniqueBundleIds: 0
+  m_EnableJsonCatalog: 1
+  m_NonRecursiveBuilding: 1
+  m_AllowNestedBundleFolders: 0
+  m_CCDEnabled: 0
+  m_maxConcurrentWebRequests: 3
+  m_UseUWRForLocalBundles: 0
+  m_BundleTimeout: 0
+  m_BundleRetryCount: 0
+  m_BundleRedirectLimit: -1
+  m_SharedBundleSettings: 0
+  m_SharedBundleSettingsCustomGroupIndex: 0
+  m_ContiguousBundles: 1
+  m_StripUnityVersionFromBundleBuild: 0
+  m_DisableVisibleSubAssetRepresentations: 0
+  m_BuiltInBundleNaming: 0
+  mBuiltInBundleCustomNaming: 
+  m_MonoScriptBundleNaming: 0
+  m_CheckForContentUpdateRestrictionsOption: 0
+  m_MonoScriptBundleCustomNaming: 
+  m_RemoteCatalogBuildPath:
+    m_Id: 7f08c835f4b47ee429a0b86f1507816e
+  m_RemoteCatalogLoadPath:
+    m_Id: 14cc59b19d091c64795410dff7b1577d
+  m_ContentStateBuildPathProfileVariableName: <default settings path>
+  m_CustomContentStateBuildPath: 
+  m_ContentStateBuildPath: 
+  m_BuildAddressablesWithPlayerBuild: 0
+  m_overridePlayerVersion: '[UnityEditor.PlayerSettings.bundleVersion]'
+  m_GroupAssets:
+  - {fileID: 11400000, guid: d3103404816a7114fbf1d3668bed24fe, type: 2}
+  - {fileID: 11400000, guid: 1bebb47c9a9a24f4cba2bc92af840333, type: 2}
+  - {fileID: 11400000, guid: 478e9424aa3835a419f8084cb3313345, type: 2}
+  - {fileID: 11400000, guid: 96f85aac45a91624f98179337083edf2, type: 2}
+  m_BuildSettings:
+    m_LogResourceManagerExceptions: 1
+    m_BundleBuildPath: Temp/com.unity.addressables/AssetBundles
+  m_ProfileSettings:
+    m_Profiles:
+    - m_InheritedParent: 
+      m_Id: b7005f734f3b87b46bd6ca5e7aec971e
+      m_ProfileName: Default
+      m_Values:
+      - m_Id: 14cc59b19d091c64795410dff7b1577d
+        m_Value: 'http://[PrivateIpAddress]:[HostingServicePort]'
+      - m_Id: 7f08c835f4b47ee429a0b86f1507816e
+        m_Value: 'ServerData/[BuildTarget]'
+      - m_Id: 823f367fb23c68c43866b70a57e8d433
+        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
+      - m_Id: da294dc13aeca40429d8f0001431c5a0
+        m_Value: Uuid
+      - m_Id: db1fe0c6a9d139746a0cf00eeb992323
+        m_Value: name
+      - m_Id: e2461c458e1982e45940138531c55101
+        m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
+      - m_Id: ff251bc4a262ceb47b8ffe6b63f2a4a5
+        m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
+    - m_InheritedParent: 
+      m_Id: 58b30624c86396240be4d9cb5618e5fb
+      m_ProfileName: DevNicola
+      m_Values:
+      - m_Id: 14cc59b19d091c64795410dff7b1577d
+        m_Value: 'https://api-scenes-equipments.iwater-crm.online/files/bdc17e29-652a-428f-87da-135798534be8/oculus/oculus/Tour_Surgut_Church/[BuildTarget]'
+      - m_Id: 7f08c835f4b47ee429a0b86f1507816e
+        m_Value: 'ServerData/[BuildTarget]'
+      - m_Id: 823f367fb23c68c43866b70a57e8d433
+        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
+      - m_Id: da294dc13aeca40429d8f0001431c5a0
+        m_Value: '{ScenarioConfigs.devUuid}'
+      - m_Id: db1fe0c6a9d139746a0cf00eeb992323
+        m_Value: '{ScenarioConfigs.groupName}'
+      - m_Id: e2461c458e1982e45940138531c55101
+        m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
+      - m_Id: ff251bc4a262ceb47b8ffe6b63f2a4a5
+        m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
+    m_ProfileEntryNames:
+    - m_Id: 14cc59b19d091c64795410dff7b1577d
+      m_Name: Remote.LoadPath
+      m_InlineUsage: 0
+    - m_Id: 7f08c835f4b47ee429a0b86f1507816e
+      m_Name: Remote.BuildPath
+      m_InlineUsage: 0
+    - m_Id: 823f367fb23c68c43866b70a57e8d433
+      m_Name: BuildTarget
+      m_InlineUsage: 0
+    - m_Id: da294dc13aeca40429d8f0001431c5a0
+      m_Name: Tour-3-ChurchSurgut_Uuid
+      m_InlineUsage: 0
+    - m_Id: db1fe0c6a9d139746a0cf00eeb992323
+      m_Name: Tour-3-ChurchSurgut_GroupName
+      m_InlineUsage: 0
+    - m_Id: e2461c458e1982e45940138531c55101
+      m_Name: Local.BuildPath
+      m_InlineUsage: 0
+    - m_Id: ff251bc4a262ceb47b8ffe6b63f2a4a5
+      m_Name: Local.LoadPath
+      m_InlineUsage: 0
+    m_ProfileVersion: 1
+  m_LabelTable:
+    m_LabelNames:
+    - default
+  m_SchemaTemplates: []
+  m_GroupTemplateObjects:
+  - {fileID: 11400000, guid: 94366b26e144bea4da7749b904bba098, type: 2}
+  m_InitializationObjects: []
+  m_CertificateHandlerType:
+    m_AssemblyName: 
+    m_ClassName: 
+  m_ActivePlayerDataBuilderIndex: 2
+  m_DataBuilders:
+  - {fileID: 11400000, guid: 4bfd7a9bde16ad34fbbf9bc82a67f236, type: 2}
+  - {fileID: 11400000, guid: 0a7a971cee055de44a23c7d8875aa2a7, type: 2}
+  - {fileID: 11400000, guid: 29b5344f3e0bba9498fcefcd026a51bf, type: 2}
+  m_ActiveProfileId: 58b30624c86396240be4d9cb5618e5fb
